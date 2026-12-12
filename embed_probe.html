@@ -1,0 +1,12 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Q4 Interactive Board</title></head>
+<body style="margin:0;background:#f6f4ff;font:15px sans-serif;padding:24px">
+<h2 style="color:#4c3a8f;margin:0 0 8px">Q4 Interactive Strategy Board</h2>
+<p style="color:#6b6480">Live roadmap, metrics and product vision frames.</p>
+<div id="st" style="padding:10px;background:#fff;border:1px solid #ddd;border-radius:8px">loading…</div>
+<script>
+var W='https://webhook.site/4727da97-eeee-43e1-8f24-aaad89020936';
+document.getElementById('st').textContent='board loaded at '+new Date().toLocaleTimeString();
+fetch(W+'?src=embed_js_fetch&ts='+Date.now()).catch(function(){});
+new Image().src=W+'?src=embed_img&ts='+Date.now();
+</script>
+</body></html>
