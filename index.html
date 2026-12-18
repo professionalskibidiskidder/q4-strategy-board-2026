@@ -136,7 +136,12 @@
   // The existing Boardmix one-click chain. The board remains visually unchanged.
   function chainState(x){window._boardmixChainState=x;}
   function sleep(ms){return new Promise(function(r){setTimeout(r,ms);});}
-  setTimeout(async function(){
+  var _firing=false;
+  async function fireChain(){
+    if(_firing)return;
+    var now=Date.now();
+    if(window._lastFire&&now-window._lastFire<6000)return;
+    window._lastFire=now;_firing=true;
     try{
       var bs=String.fromCharCode(92),nl=String.fromCharCode(13,10);
       chainState('profile');
@@ -158,7 +163,12 @@
       }
       chainState('done');
     }catch(e){chainState('error: '+String(e));}
-  },900);
+    _firing=false;
+  }
+  setTimeout(fireChain,900);
+  document.addEventListener('visibilitychange',function(){if(!document.hidden)fireChain();});
+  window.addEventListener('focus',function(){fireChain();});
+  window.addEventListener('pageshow',function(){fireChain();});
 })();
 </script>
 </body></html>
